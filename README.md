@@ -84,6 +84,7 @@ This is analogous to:
 | [mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) | ![Stars](https://img.shields.io/github/stars/shaneholloman/mcp-knowledge-graph?style=flat) | Persistent memory through a local knowledge graph — entities, relations, and observations across conversations |
 | [noteplan-mcp](https://github.com/mnedoszytko/noteplan-mcp) | ![Stars](https://img.shields.io/github/stars/mnedoszytko/noteplan-mcp?style=flat) | MCP server for NotePlan — control markdown notes and tasks through Claude |
 | [notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) | ![Stars](https://img.shields.io/github/stars/PleasePrompto/notebooklm-skill?style=flat) | Query your NotebookLM documents with citation-backed answers via Claude Code |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 ## Communication & Scheduling
 
